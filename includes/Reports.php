@@ -44,7 +44,7 @@ final class Reports {
     }
     public function boot(): void {
         add_action('admin_menu',function(){
-            $screen = add_menu_page('Kargo Operasyonları', 'MYS Tasarım Shipping and Labels', 'manage_woocommerce', self::PAGE, [$this,'page'], 'none', 57);
+            $screen = add_menu_page('Kargo Operasyonları', 'MYS Kargo Takip ve Etiket', 'manage_woocommerce', self::PAGE, [$this,'page'], 'none', 57);
             add_submenu_page(self::PAGE, 'Kargo Operasyonları', 'Kargo Operasyonları', 'manage_woocommerce', self::PAGE);
             if ($screen) {
                 add_action('load-'.$screen, static function (): void {

@@ -1,18 +1,20 @@
-=== MYS Tasarım Shipping and Labels for WooCommerce ===
+=== MYS Kargo Takip ve Etiket for WooCommerce ===
 Contributors: mystasarim
 Tags: kargo takip, woocommerce, shipping labels, shipment tracking, türkiye
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 2.4.34
+Stable tag: 2.4.35
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Free WooCommerce shipment tracking, barcode labels, CSV reports and Türkiye checkout fields.
+Free WooCommerce shipping plugin with shipment tracking, barcode labels, packing slips, CSV reports and Türkiye checkout fields.
 
 == Description ==
 
-MYS Tasarım Shipping and Labels brings manual shipment tracking, printable Code 128 labels, packing slips and CSV shipping reports into the same WooCommerce workflow. It is free and open source, and its interface is in Turkish. Manual tracking works without a developer account, activation key or external service.
+**MYS Kargo Takip ve Etiket for WooCommerce** provides free WooCommerce shipment tracking, printable Code 128 labels, packing slips and CSV shipping reports. Its interface is in Turkish. Optional carrier, ERP and messaging integrations are configured separately.
+
+**MYS Kargo Takip ve Etiket for WooCommerce**, Türkiye’deki mağazalar için ücretsiz ve açık kaynak bir kargo eklentisidir. Siparişe kargo takip numarası ekleyin, barkodlu kargo etiketi ve hazırlık fişi yazdırın, sevkiyatları CSV raporlarıyla yönetin. Manuel takip için üyelik, lisans anahtarı veya e-posta doğrulaması gerekmez.
 
 Türkiye'deki WooCommerce mağazaları için ücretsiz kargo takibi: siparişe takip numarası ekleyin, müşteriye Hesabım sayfasında kargo durumunu gösterin ve kargo operasyonlarını CSV olarak dışa aktarın. İsteğe bağlı olarak ödeme ekranında il, ilçe, mahalle ve fatura alanlarını düzenleyin.
 
@@ -30,9 +32,9 @@ External carrier, ERP and messaging providers may charge for their services or r
 == Installation ==
 
 1. Install and activate WooCommerce.
-2. Install and activate MYS Tasarım Shipping and Labels.
-3. Go to **MYS Tasarım Shipping and Labels → Kurulum** and choose manual, direct carrier or external ERP shipment management.
-4. Review the settings in **MYS Tasarım Shipping and Labels → Ayarlar**. Carrier connections, Entegra XML and messaging channels require explicit configuration. Manual tracking is available without an external account.
+2. Install and activate MYS Kargo Takip ve Etiket.
+3. Go to **MYS Kargo Takip ve Etiket → Kurulum** and choose manual, direct carrier or external ERP shipment management.
+4. Review the settings in **MYS Kargo Takip ve Etiket → Ayarlar**. Carrier connections, Entegra XML and messaging channels require explicit configuration. Manual tracking is available without an external account.
 5. Use a test order before enabling a live connection. PHP SOAP is needed for Yurtiçi Kargo. PHP DOM is needed for the optional XML feed. PHP OpenSSL is needed to save API secrets.
 
 == External services ==
@@ -83,7 +85,7 @@ The distributed PHP, JavaScript and CSS files are the editable source. JavaScrip
 
 == Frequently Asked Questions ==
 
-= Is MYS Tasarım Shipping and Labels free? =
+= Is MYS Kargo Takip ve Etiket free? =
 
 Yes. Installing the plugin and using its local features is free and does not require email verification. Optional services have their own account requirements and prices.
 
@@ -109,9 +111,14 @@ Tracking, invoice and optional agreement data is stored with WooCommerce orders.
 
 * The offline Türkiye district, neighborhood and village lists use the October 2025 [Turkey Administrative Units Dataset](https://github.com/sabrigunes/turkey-administrative-units-dataset/tree/359332c0270b946621ca2ff816fc120253d689c1), dedicated under CC0 1.0. See `data/PROVENANCE.txt` for the source and conversion.
 * The Code 128 implementation uses the included [Picqer PHP Barcode Generator](https://github.com/picqer/php-barcode-generator) source, under LGPL-3.0. Its namespace is prefixed to avoid collisions.
-* Carrier and platform names identify compatible services. MYS Tasarım Shipping and Labels is independently developed.
+* Carrier and platform names identify compatible services. MYS Kargo Takip ve Etiket is independently developed.
 
 == Changelog ==
+
+= 2.4.35 =
+* Renamed the display name to MYS Kargo Takip ve Etiket for WooCommerce.
+* Updated listing descriptions, banners, screenshots and interface labels to make the shipping features clear.
+* Preserved the plugin entry point, settings and existing shipment records.
 
 = 2.4.34 =
 * Renamed the plugin to MYS Tasarım Shipping and Labels for WooCommerce.

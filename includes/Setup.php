@@ -14,7 +14,7 @@ final class Setup {
 
     public function boot(): void {
         add_action('admin_menu', function (): void {
-            $screen = add_submenu_page(Reports::PAGE, 'MYS Tasarım Shipping and Labels Kurulumu', 'Kurulum', self::CAPABILITY, self::PAGE, [$this, 'render']);
+            $screen = add_submenu_page(Reports::PAGE, 'MYS Kargo Takip ve Etiket Kurulumu', 'Kurulum', self::CAPABILITY, self::PAGE, [$this, 'render']);
             if ($screen) add_action('load-'.$screen, static function (): void {
                 wp_enqueue_script('wcyk-setup', plugins_url('assets/setup.js', WCYK_FILE), [], WCYK_VERSION, true);
             });
@@ -57,7 +57,7 @@ final class Setup {
         $detected = self::detected();
         ?>
         <div class="wrap" id="wcyk-setup">
-            <h1>MYS Tasarım Shipping and Labels Kurulumu</h1>
+            <h1>MYS Kargo Takip ve Etiket Kurulumu</h1>
             <h2>Gönderi yönetimi</h2>
             <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
                 <input type="hidden" name="action" value="wcyk_finish_setup">
@@ -68,7 +68,7 @@ final class Setup {
                         <option value="<?php echo esc_attr($value); ?>" <?php selected($fresh ? 'manual' : $settings['fulfilment_mode'], $value); ?>><?php echo esc_html($name); ?></option>
                     <?php endforeach; ?>
                 </select>
-                <p>Taşıyıcı ve Entegra bağlantılarını kurulumdan sonra MYS Tasarım Kargo ayarlarında yapılandırabilirsiniz.</p>
+                <p>Taşıyıcı ve Entegra bağlantılarını kurulumdan sonra MYS Kargo Takip ve Etiket ayarlarında yapılandırabilirsiniz.</p>
                 <h2>Mevcut kargo kayıtları</h2>
                 <?php if ($detected): ?>
                     <ul class="ul-disc">
@@ -79,7 +79,7 @@ final class Setup {
                 <?php else: ?>
                     <p>Desteklenen bir kargo eklentisi saptanmadı. Daha önce kaldırılan eklentilerden kalan kayıtları da tarayabilirsiniz.</p>
                 <?php endif; ?>
-                <p><label><input type="checkbox" name="recognize" value="yes" <?php checked($fresh || $settings['recognize']==='yes'); ?>> Mevcut takip kayıtlarını MYS Tasarım Kargo’te göster</label></p>
+                <p><label><input type="checkbox" name="recognize" value="yes" <?php checked($fresh || $settings['recognize']==='yes'); ?>> Mevcut takip kayıtlarını MYS Kargo Takip ve Etiket içinde göster</label></p>
                 <p>İçe aktarma, sipariş başına son okunabilen takip kaydının bir kopyasını saklar. Firma, numara ve HTTPS takip bağlantısı alınır.</p>
                 <p><button type="button" class="button" id="wcyk-import-tracking" data-url="<?php echo esc_url(admin_url('admin-ajax.php')); ?>" data-nonce="<?php echo esc_attr(wp_create_nonce('wcyk_import_tracking')); ?>">Takip kayıtlarını içe aktar</button></p>
                 <p id="wcyk-import-status" role="status" aria-live="polite"></p>

@@ -186,7 +186,7 @@ final class Notifications {
             $message.=' ('.$stage.')';
         }
         try {
-            $order->add_order_note('MYS Tasarım Shipping and Labels — '.$message,false,false);
+            $order->add_order_note('MYS Kargo Takip ve Etiket — '.$message,false,false);
         } catch (\Throwable $error) {
             wc_get_logger()->error('Bildirim sonucu sipariş hareketlerine yazılamadı.',['source'=>'wc-yurtici-kargo','order_id'=>$order->get_id()]);
         }

@@ -54,7 +54,7 @@ final class Settings {
                 wp_safe_redirect(admin_url('admin.php?page=wc-settings&tab=wcyk'));
                 exit;
             };
-            $screen = add_submenu_page(Reports::PAGE, 'MYS Tasarım Shipping and Labels Ayarları', 'Ayarlar', 'manage_options', 'wcyk-settings', $redirect);
+            $screen = add_submenu_page(Reports::PAGE, 'MYS Kargo Takip ve Etiket Ayarları', 'Ayarlar', 'manage_options', 'wcyk-settings', $redirect);
             if ($screen) add_action('load-'.$screen, $redirect);
         }, 91);
         add_filter('parent_file', static function ($parent) {
@@ -63,7 +63,7 @@ final class Settings {
         add_filter('submenu_file', static function ($submenu) {
             return self::isSettingsTab() ? 'wcyk-settings' : $submenu;
         });
-        add_filter('woocommerce_settings_tabs_array',static function ($tabs) {$tabs['wcyk']=__('MYS Tasarım Shipping and Labels','mystasarim-shipping-labels');return $tabs;},50);
+        add_filter('woocommerce_settings_tabs_array',static function ($tabs) {$tabs['wcyk']=__('MYS Kargo Takip ve Etiket','mystasarim-shipping-labels');return $tabs;},50);
         add_action('woocommerce_settings_tabs_wcyk',[$this,'render']);
         add_action('woocommerce_update_options_wcyk',[$this,'save']);
     }

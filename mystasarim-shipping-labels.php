@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: MYS Tasarım Shipping and Labels for WooCommerce
+ * Plugin Name: MYS Kargo Takip ve Etiket for WooCommerce
  * Description: WooCommerce için kargo takibi, etiket, operasyon raporu, Türkiye adres ve fatura alanları ve isteğe bağlı taşıyıcı bağlantıları.
- * Version: 2.4.34
+ * Version: 2.4.35
  * Author: MYS Tasarım
  * Requires at least: 6.5
  * Requires PHP: 8.2
@@ -13,7 +13,7 @@
  */
 defined('ABSPATH') || exit;
 define('WCYK_FILE', __FILE__);
-define('WCYK_VERSION', '2.4.34');
+define('WCYK_VERSION', '2.4.35');
 require_once __DIR__.'/includes/ShopPhp.php';
 foreach (['Operations','Packaging','Bridge','Reports','Messages','Appearance','SettingsUI','Protocol','Settings','API','Service','ShipmentJobs','Shipping','Hooks','Cron','Notifications','Invoice','Carriers','Checkout','Variables','Rules','Agreements','Labels','Relay','Suite','Setup','Admin','EntegraPush','Plugin'] as $wcyk_class) require_once __DIR__.'/includes/'.$wcyk_class.'.php';
 unset($wcyk_class);

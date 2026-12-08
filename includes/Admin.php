@@ -137,7 +137,7 @@ final class Admin {
         $info=Shipping::info($order);
         $dispatch=Shipping::dispatch($order);
         echo '<div class="wcyk-box" data-order="'.esc_attr($id).'" data-nonce="'.esc_attr(wp_create_nonce('wcyk_order_'.$id)).'" data-url="'.esc_url(admin_url('admin-ajax.php')).'">';
-        echo '<header class="wcyk-order-header"><span class="dashicons dashicons-archive" aria-hidden="true"></span><div><h3>MYS Tasarım Shipping and Labels</h3><p>Sipariş #'.esc_html($order->get_order_number()).'</p></div>';
+        echo '<header class="wcyk-order-header"><span class="dashicons dashicons-archive" aria-hidden="true"></span><div><h3>MYS Kargo Takip ve Etiket</h3><p>Sipariş #'.esc_html($order->get_order_number()).'</p></div>';
         echo '<span class="wcyk-order-state" style="--wcyk-state-color:'.esc_attr($dispatch['color']).';--wcyk-state-bg:'.esc_attr($dispatch['background']).'">'.esc_html($dispatch['label']).'</span></header>';
         echo '<div class="wcyk-order-layout"><section class="wcyk-order-summary"><h3>Gönderi bilgileri</h3>';
         if ($info['key'] !== '' && $info['carrier'] !== '') echo '<p class="wcyk-order-carrier"><strong>'.wp_kses_post(Appearance::carrierLabel($info['carrier'],$info['source'])).'</strong></p>';

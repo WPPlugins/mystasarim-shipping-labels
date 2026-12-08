@@ -28,12 +28,12 @@ final class Plugin {
     public static function privacyPolicy(): void {
         if (!function_exists('wp_add_privacy_policy_content')) return;
         $paragraphs = [
-            __('MYS Tasarım Shipping and Labels stores shipment references and tracking history with the WooCommerce order. If enabled, it also stores invoice type, tax or identity details, address fields, and records of checkout agreement acceptance.', 'mystasarim-shipping-labels'),
+            __('MYS Kargo Takip ve Etiket stores shipment references and tracking history with the WooCommerce order. If enabled, it also stores invoice type, tax or identity details, address fields, and records of checkout agreement acceptance.', 'mystasarim-shipping-labels'),
             __('If the store enables a carrier connection, the carrier or its integration provider receives the shipment reference and the delivery and contact details needed to fulfill the order. If the store enables the private Entegra feed, authorized requests can receive order lines, shipping and billing information, and shipment references.', 'mystasarim-shipping-labels'),
             __('If enabled, SMS and WhatsApp services receive the recipient’s phone number and the configured message or template data. The automated WhatsApp channel requires the order’s WhatsApp opt-in. Email uses the store’s WordPress mail service. Administrators may also open a separate WhatsApp conversation link containing the customer’s number.', 'mystasarim-shipping-labels'),
             __('Shipment and invoice records follow the store’s WooCommerce order retention settings. Pending notifications contain an encrypted copy of recipient data needed to send the message. Notification history records the event and provider result.', 'mystasarim-shipping-labels'),
         ];
-        wp_add_privacy_policy_content('MYS Tasarım Shipping and Labels', '<p>'.implode('</p><p>', array_map('esc_html', $paragraphs)).'</p>');
+        wp_add_privacy_policy_content('MYS Kargo Takip ve Etiket', '<p>'.implode('</p><p>', array_map('esc_html', $paragraphs)).'</p>');
     }
     public static function table(): string { global $wpdb; return $wpdb->prefix.'wcyk_operations'; }
     public static function install(): void {

@@ -21,7 +21,7 @@ final class ShopPhp {
 
     public static function settings(array $settings): void {
         echo '<p>Entegra yalnızca bağlantı açıldıktan sonra oluşturulan, son 7 gün içindeki ve canlı Yurtiçi CargoKey değeri doğrulanmış ödemesi alınmış siparişleri alır. CargoKey, &lt;kargokodu&gt; alanında gider.</p>';
-        echo '<p>Bu akışta gönderiyi MYS Tasarım Shipping and Labels oluşturur. Entegra’da bu siparişleri otomatik kargoya göndermeyi kapalı tutun. Aynı siparişleri WooCommerce bağlantısından da içeri almak ikinci bir kayıt oluşturabilir.</p>';
+        echo '<p>Bu akışta gönderiyi MYS Kargo Takip ve Etiket oluşturur. Entegra’da bu siparişleri otomatik kargoya göndermeyi kapalı tutun. Aynı siparişleri WooCommerce bağlantısından da içeri almak ikinci bir kayıt oluşturabilir.</p>';
         echo '<p>Pilot seçeneği, örnek siparişi WooCommerce’e kaydetmeden XML adresinde sunar. Pilot için Entegra’da otomatik kargo ve muhasebe aktarımını kapalı tutun.</p>';
         echo '<p>Entegra’da <strong>Ayarlar → E-ticaret → ShopPHP → İsim</strong> alanına mağaza adınızı yazabilirsiniz. Bağlantı adı ve siparişin platform simgesi ayrı alanlardır.</p>';
         if (!in_array($settings['shopphp_enabled'], ['yes', 'pilot'], true) || $settings['shopphp_key'] === '') {

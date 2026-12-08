@@ -139,10 +139,10 @@ final class ShipmentJobs {
                 $detail=$permanent?$error->getMessage().' Sipariş bilgilerini düzeltin.':($state==='rejected'?'Yurtiçi isteği reddetti.':(in_array($state,['unknown','submitting'],true)
                     ?'Yurtiçi sonucu belirsiz. Aynı anahtar sorgulanır, ikinci gönderi açılmaz.'
                     :'Gönderi başlatılamadı. Sipariş notlarını, servis ve gönderi ayarlarını kontrol edin.'));
-                $o->add_order_note('MYS Tasarım Kargo arka plan görevi, deneme '.($attempt+1).': '.$detail.' '.($retry?'Tekrar deneme planlandı.':'Otomatik denemeler durduruldu.'));
-                if (!$retry && !wp_mail(get_option('admin_email'),'MYS Tasarım Shipping and Labels — gönderi oluşturulamadı #'.$id,
+                $o->add_order_note('MYS Kargo Takip ve Etiket arka plan görevi, deneme '.($attempt+1).': '.$detail.' '.($retry?'Tekrar deneme planlandı.':'Otomatik denemeler durduruldu.'));
+                if (!$retry && !wp_mail(get_option('admin_email'),'MYS Kargo Takip ve Etiket — gönderi oluşturulamadı #'.$id,
                     $detail."\n".admin_url('admin.php?page=wc-orders&action=edit&id='.$id))) {
-                    $o->add_order_note('MYS Tasarım Kargo: Yönetici uyarısı posta sistemine teslim edilemedi.');
+                    $o->add_order_note('MYS Kargo Takip ve Etiket: Yönetici uyarısı posta sistemine teslim edilemedi.');
                 }
             }
         } finally {$this->service->release($id,'job-'.$env,$token);}
