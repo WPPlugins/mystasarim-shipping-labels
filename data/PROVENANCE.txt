@@ -1,0 +1,29 @@
+Türkiye administrative names — CC0 1.0
+Source: Sabri Güneş, Turkey Administrative Units Dataset, October 2025.
+Snapshot: https://github.com/sabrigunes/turkey-administrative-units-dataset/tree/359332c0270b946621ca2ff816fc120253d689c1
+Inputs: json/cities.json, json/districts.json, json/neigborhoods.json, csv/villages.csv.
+Upstream dataset licence: LICENSE-CC0-1.0.txt.
+The dataset identifies the Turkish Ministry of Interior's administrative list
+as its original source. The bundled files provide an offline address aid.
+Conversion: joined names with the upstream province and district IDs;
+mapped zero district IDs to the province's Merkez district; used WooCommerce
+TR province codes, normalized Turkish casing and settlement suffixes, removed
+duplicates, and sorted names. Internal dataset IDs are not distributed.
+Coverage: 81 provinces, 973 districts, 50,176 distinct display options.
+
+Carrier catalogue — factual names and links, compiled for MYS Tasarım Shipping and Labels
+Provider keys serve as compatibility identifiers for saved configurations.
+Entries with an empty URL use the tracking link entered by the operator.
+Public tracking pages verified on 17 November 2026:
+https://www.araskargo.com.tr/
+https://www.birgundekargo.com/
+https://www.dhl.com/tr-tr/home/tracking.html
+https://www.dhlecommerce.com.tr/gonderitakip
+https://www.fedex.com/tr-tr/tracking.html
+https://www.hepsijet.com/gonderi-takibi
+https://www.turkiye.gov.tr/ptt-gonderi-takip
+https://www.scotty.com.tr/kargo-takip-kolaylasiyor-scottynin-yenilikci-takip-sistemleri
+https://www.suratkargo.com.tr/KargoTakip/
+https://kargotakip.trendyol.com/
+https://www.ups.com/track
+https://www.yurticikargo.com/tr/online-servisler/gonderi-sorgula

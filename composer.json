@@ -1,0 +1,14 @@
+{
+    "name": "mys-tasarim/mystasarim-shipping-labels",
+    "description": "Shipment tracking and shipping operations for WooCommerce.",
+    "type": "wordpress-plugin",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "WCYurtici\\Vendor\\Picqer\\Barcode\\": "vendor/picqer/src/"
+        }
+    }
+}

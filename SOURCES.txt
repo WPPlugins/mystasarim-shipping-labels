@@ -1,0 +1,24 @@
+# Editable sources
+
+The PHP files in the plugin root and includes/ are the application source.
+The JavaScript and CSS files in assets/ are editable, unminified source files
+and are loaded directly by WordPress. No compiler, bundler, remote loader or
+build step is required.
+
+Optional formatting uses Prettier 3.10.1 from the npm registry. From this
+directory, a development installation of Prettier can format assets with
+`prettier --write "assets/*.js" "assets/*.css"`.
+Formatting is optional and produces the same editable source files.
+
+## Third-party source
+
+The PHP barcode implementation is distributed as source in vendor/picqer/src/.
+Upstream project: https://github.com/picqer/php-barcode-generator
+Its LGPL-3.0 licence is in vendor/picqer/LICENSE.md. The bundled namespace
+is prefixed with WCYurtici\Vendor\ to avoid conflicts with other plugins.
+The original upstream copyright and licence notices are retained.
+The small source autoloader is vendor/autoload.php.
+This is a vendored source snapshot rather than a Composer install at runtime.
+
+The CC0 offline locality source and transformation details are documented in
+data/PROVENANCE.txt and data/LICENSE-CC0-1.0.txt.

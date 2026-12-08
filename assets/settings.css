@@ -1,0 +1,520 @@
+.wcyk-settings {
+  --wcyk-admin: #164e63;
+  max-width: 1240px;
+  margin-top: 20px;
+  color: #172b45;
+}
+.wcyk-settings-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 30px;
+  border-radius: 18px;
+  background: #102b42;
+  color: #fff;
+  margin-bottom: 22px;
+  gap: 20px;
+}
+.wcyk-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: #a7d9e8;
+  font-weight: 700;
+}
+.wcyk-settings-hero h2 {
+  font-size: 27px;
+  color: #fff;
+  margin: 12px 0;
+}
+.wcyk-settings-hero p {
+  color: #d3e6f1;
+  margin: 0;
+}
+.wcyk-env-badge {
+  border: 1px solid #7ba3b8;
+  border-radius: 999px;
+  padding: 9px 14px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.wcyk-settings-layout {
+  display: grid;
+  grid-template-columns: 205px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+.wcyk-settings-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  position: sticky;
+  top: 48px;
+  background: #fff;
+  border: 1px solid #dde5ed;
+  border-radius: 14px;
+  padding: 10px;
+}
+.wcyk-settings-tabs button {
+  appearance: none;
+  border: 0;
+  background: none;
+  border-radius: 9px;
+  text-align: left;
+  padding: 11px 12px;
+  cursor: pointer;
+  color: #465a6c;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.wcyk-settings-tabs button[aria-selected="true"] {
+  background: #e8f3f7;
+  color: #103b50;
+  font-weight: 700;
+  box-shadow: inset 3px 0 #137f97;
+}
+.wcyk-settings-tabs button:hover {
+  background: #f0f5f8;
+}
+.wcyk-settings-tabs button:focus-visible {
+  outline: 2px solid #137f97;
+  outline-offset: 2px;
+}
+.wcyk-settings-panel {
+  background: #fff;
+  border: 1px solid #dde5ed;
+  border-radius: 16px;
+  padding: 25px;
+  min-width: 0;
+}
+.wcyk-settings-panel[hidden],
+.wcyk-carrier-design[hidden] {
+  display: none !important;
+}
+.wcyk-settings-panel > h2 {
+  font-size: 23px;
+  margin: 0 0 18px;
+}
+.wcyk-settings-panel > p {
+  color: #627086;
+  line-height: 1.7;
+}
+.wcyk-settings .form-table th {
+  width: 230px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.wcyk-settings .form-table td {
+  padding-right: 0;
+}
+.wcyk-settings input.regular-text,
+.wcyk-settings textarea,
+.wcyk-settings select {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.wcyk-settings textarea {
+  display: block;
+  min-width: 0;
+  resize: vertical;
+  line-height: 1.6;
+  border-radius: 6px;
+}
+.wcyk-settings .wcyk-row {
+  margin: 12px 0;
+  border-radius: 10px;
+}
+.wcyk-settings .wcyk-row label {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.wcyk-settings pre {
+  padding: 16px;
+  background: #f4f7fa;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.wcyk-settings-save-hint {
+  color: #607084;
+  padding: 15px 0;
+}
+.wcyk-logo-preview {
+  height: 96px;
+  max-width: 240px;
+  border: 1px dashed #b5c6d3;
+  background: #f7fafc;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  padding: 8px;
+}
+.wcyk-logo-preview img {
+  max-width: 100%;
+  max-height: 90px;
+  object-fit: contain;
+}
+.wcyk-carrier-picker {
+  display: block;
+  font-weight: 600;
+  margin: 20px 0;
+}
+.wcyk-carrier-picker select {
+  display: block;
+  margin-top: 8px;
+  max-width: 340px;
+}
+.wcyk-carrier-design {
+  border-top: 1px solid #e5ebf0;
+  padding-top: 15px;
+}
+.wcyk-settings .wcyk-provider-tools {
+  border-top: 1px solid #e5ebf0;
+  padding-top: 20px;
+}
+.wcyk-settings .form-table tr {
+  border-bottom: 1px solid #f0f3f6;
+}
+@media (max-width: 900px) {
+  .wcyk-settings-layout {
+    grid-template-columns: 1fr;
+  }
+  .wcyk-settings-tabs {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .wcyk-settings-tabs button {
+    flex: 0 0 auto;
+  }
+  .wcyk-settings-hero {
+    padding: 22px;
+  }
+  .wcyk-settings-panel {
+    padding: 18px;
+  }
+}
+@media (max-width: 600px) {
+  .wcyk-settings-hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .wcyk-settings-hero h2 {
+    font-size: 22px;
+  }
+  .wcyk-settings .form-table,
+  .wcyk-settings .form-table tbody,
+  .wcyk-settings .form-table tr,
+  .wcyk-settings .form-table th,
+  .wcyk-settings .form-table td {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  .wcyk-settings .form-table th {
+    padding-bottom: 6px;
+  }
+  .wcyk-settings .form-table td {
+    padding: 0 0 20px;
+  }
+  .wcyk-settings-tabs {
+    gap: 3px;
+  }
+  .wcyk-settings-tabs button {
+    padding: 8px;
+    font-size: 12px;
+  }
+}
+
+.wcyk-field-sort {
+  margin: 16px 0 24px;
+  padding: 0;
+  list-style: none;
+}
+.wcyk-field-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  margin: 8px 0;
+  background: #f8fafc;
+  border: 1px solid #dce5ee;
+  border-radius: 10px;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+.wcyk-field-item:hover {
+  border-color: #137f97;
+  background: #f0f8fb;
+}
+.wcyk-field-item.wcyk-dragging {
+  opacity: 0.5;
+  border: 2px dashed #137f97;
+}
+.wcyk-field-name {
+  flex: 1;
+  font-weight: 600;
+}
+.wcyk-field-handle,
+.wcyk-field-up,
+.wcyk-field-down {
+  border: 1px solid #d4dfe8;
+  border-radius: 7px;
+  background: #fff;
+  color: #164e63;
+  min-width: 36px;
+  min-height: 36px;
+  cursor: pointer;
+}
+.wcyk-field-handle {
+  cursor: grab;
+  font-size: 24px;
+}
+.wcyk-field-handle:active {
+  cursor: grabbing;
+}
+.wcyk-field-sort button:focus-visible {
+  outline: 2px solid #137f97;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wcyk-field-item {
+    transition: none;
+  }
+}
+
+.wcyk-carrier-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #dde5ed;
+}
+
+.wcyk-carrier-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 9px;
+  min-height: 36px;
+  border: 1px solid #d8e2eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #172b45;
+  cursor: pointer;
+}
+
+.wcyk-carrier-tabs button[aria-selected="true"] {
+  background: #e8f3f7;
+  border-color: #137f97;
+  font-weight: 600;
+}
+
+.wcyk-carrier-tabs button:focus-visible {
+  outline: 2px solid #137f97;
+  outline-offset: 2px;
+}
+
+[data-wcyk-api-panel][hidden] {
+  display: none !important;
+}
+
+/* Display the banner and icon from the supplied 1407 x 768 brand board. */
+.wcyk-brand-banner,
+.wcyk-brand-icon,
+.plugins
+  tr:is(
+    [data-plugin$="/wc-yurtici-kargo.php"],
+    [data-plugin="mystasarim-shipping-labels/mystasarim-shipping-labels.php"]
+  )
+  .plugin-title
+  strong::before {
+  background-image: url("brand-banner.png");
+  background-repeat: no-repeat;
+}
+
+.wcyk-settings-hero.wcyk-branded-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  padding: 12px;
+  gap: 0;
+  background: #102e46;
+}
+
+.wcyk-brand-banner {
+  aspect-ratio: 1100 / 300;
+  width: 100%;
+  align-self: center;
+  background-color: #173950;
+  background-size: 127.91% auto;
+  background-position: 12.75% 91.24%;
+  border-radius: 12px;
+}
+
+.wcyk-brand-heading {
+  padding: clamp(14px, 2.1vw, 28px);
+}
+
+.wcyk-brand-heading h2 {
+  margin: 8px 0;
+  line-height: 1.2;
+}
+
+.wcyk-brand-heading .wcyk-env-badge {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 5px 10px;
+  color: #e3f2f5;
+}
+
+.wcyk-operations-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 16px 0 12px;
+}
+
+.wcyk-brand-icon,
+.plugins
+  tr:is(
+    [data-plugin$="/wc-yurtici-kargo.php"],
+    [data-plugin="mystasarim-shipping-labels/mystasarim-shipping-labels.php"]
+  )
+  .plugin-title
+  strong::before {
+  display: block;
+  flex: 0 0 52px;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  background-color: #228aa1;
+  background-size: 628.13% auto;
+  background-position: 79.8% 14.71%;
+}
+
+.wcyk-brand-name {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.wcyk-brand-name .wcyk-brand-icon {
+  flex-basis: 28px;
+  border-radius: 6px;
+}
+
+.plugins
+  tr:is(
+    [data-plugin$="/wc-yurtici-kargo.php"],
+    [data-plugin="mystasarim-shipping-labels/mystasarim-shipping-labels.php"]
+  )
+  .plugin-title
+  strong::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  margin-inline-end: 8px;
+  vertical-align: middle;
+  border-radius: 5px;
+}
+
+.wcyk-operations-brand {
+  color: #28576a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.wcyk-operations-heading h1 {
+  padding: 0;
+}
+
+@media (max-width: 1100px) {
+  .wcyk-settings-hero.wcyk-branded-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.wcyk-settings .wcyk-settings-tabs {
+  max-height: calc(100vh - 68px);
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 14px;
+}
+
+.wcyk-settings-tab-group {
+  display: grid;
+  gap: 3px;
+}
+.wcyk-settings-tab-group + .wcyk-settings-tab-group {
+  margin-top: 7px;
+  padding-top: 7px;
+  border-top: 1px solid #e4edf2;
+}
+.wcyk-settings-tab-group p {
+  margin: 2px 0 4px;
+  padding-inline: 10px;
+  color: #536577;
+  font-size: 11px;
+  font-weight: 700;
+}
+.wcyk-settings-shortcuts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 14px;
+}
+.wcyk-settings-shortcuts a {
+  color: #e3f2f5;
+  text-underline-offset: 3px;
+}
+.wcyk-settings-shortcuts .wcyk-env-badge {
+  margin: 0;
+}
+.wcyk-settings .wcyk-settings-panel {
+  box-shadow: 0 8px 24px #1739500a;
+}
+.wcyk-settings .wcyk-settings-panel > h2 {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e5edf2;
+}
+.wcyk-settings .form-table :is(input.regular-text, textarea, select) {
+  min-height: 36px;
+  border-color: #aebdca;
+}
+
+@media (max-width: 900px) {
+  .wcyk-settings .wcyk-settings-tabs {
+    display: grid;
+    max-height: none;
+  }
+  .wcyk-settings-tab-group {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .wcyk-settings-tab-group p {
+    flex-basis: 100%;
+  }
+}
+
+.wcyk-brand-banner {
+  background-image: url("brand-banner.png");
+  background-size: contain;
+  background-position: center;
+  aspect-ratio: 772 / 250;
+}
+.wcyk-brand-icon,
+.plugins
+  tr[data-plugin="mystasarim-shipping-labels/mystasarim-shipping-labels.php"]
+  .plugin-title
+  strong::before {
+  background-image: url("brand-icon.png");
+  background-size: contain;
+  background-position: center;
+}

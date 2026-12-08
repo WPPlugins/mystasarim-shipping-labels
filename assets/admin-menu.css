@@ -1,0 +1,13 @@
+#adminmenu #toplevel_page_wcyk-operations .wp-menu-image::before {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  margin: 7px auto 0;
+  padding: 0;
+  border-radius: 4px;
+  background: #228aa1 url("mystasarim-shipping-labels-brand.jpg") no-repeat
+    79.8% 14.71% / 628.13% auto;
+  opacity: 1;
+}
